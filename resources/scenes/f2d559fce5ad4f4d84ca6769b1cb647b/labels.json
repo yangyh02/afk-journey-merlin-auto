@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "scene": "login",
+  "size": [
+    720,
+    1280
+  ],
+  "items": [
+    {
+      "name": "login.start",
+      "kind": "操作按钮",
+      "threshold": 0.85,
+      "box": [
+        326,
+        1034,
+        70,
+        34
+      ],
+      "roi": [
+        145,
+        960,
+        430,
+        185
+      ],
+      "file": "37526d87617343a9bd753bef654204f0.png"
+    },
+    {
+      "name": "login.logo",
+      "kind": "场景锚点",
+      "threshold": 0.85,
+      "box": [
+        21,
+        14,
+        144,
+        78
+      ],
+      "roi": [
+        0,
+        0,
+        220,
+        140
+      ],
+      "file": "fb3984572001468b9ebffde3f089f40d.png"
+    }
+  ]
+}

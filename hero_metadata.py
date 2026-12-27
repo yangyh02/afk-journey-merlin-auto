@@ -109,7 +109,7 @@ HERO_JOB = {
     "xiezi": "tk", "paomo": "tk",
     "shumo": "fz", "sishou": "fz",
     "kululu": "ss", "liuyan": "ss",
-    "meimo": "fs", "bingmo": "fs",
+    "meimo": "fs", "bingmo": "fs", "xing": "fs",
     "xiaochou": "yx", "xida": "yx",
     "shayu": "zs",
 
@@ -123,11 +123,11 @@ HERO_JOB = {
 PUSH_COMMON_HEROES = [
     "yifu", "hujin", "xiu", "wangzi",  # 耀光: 辅助,辅助,射手,战士
     "douduo", "kuishen", "jiuwei", "bailang", "lvjian",  # 绿裔: 坦克,辅助,辅助,游侠,游侠
-    "jiala",                          # 蛮血: 法师
-    "donghou", "shuangzi", "niaoshen", "luolan",  # 半神: 坦克,辅助,游侠,辅助
-    "paomo", "shumo", "meimo", "xida",  # 恶魔: 坦克,辅助,法师,游侠
-    "aidejia", "sainie", "xing",     # 亡灵/恶魔: 法师,射手,法师
-    "fulilian",                       # 虚空: 法师
+    "jiala", "baoshi",  # 蛮血
+    "taipeixi", "sainie", "aidejia",  # 亡灵
+    "donghou", "shuangzi", "luolan", "fengshen", "niaoshen",  # 半神
+    "paomo", "shumo", "meimo", "xing", "xida",  # 恶魔
+    "fuermosi", "fulilian",  # 虚空
 ]
 
 RACE_NAMES = {"yg": "耀光", "ly": "绿裔", "mx": "蛮血", "wl": "亡灵", "bs": "半神", "em": "恶魔", "xk": "虚空"}
@@ -169,3 +169,22 @@ HERO_CN_NAMES = {
     "manniao": "蛮鸟",
     "aidejia": "埃德加", "sainie": "塞涅", "xing": "星",
 }
+
+# 新角色统一登记，避免姓名、种族和职业漏填。
+for _key, _name, _race, _job in [
+    ("baoshi", "暴食", "mx", "fs"),
+    ("jiabushou", "加布兽", "xk", "fs"),
+    ("yagushou", "亚古兽", "xk", "zs"),
+    ("kaerma", "喀尔马", "wl", "tk"),
+    ("nvqixin", "女骑（新）", "yg", "yx"),
+    ("fengshen", "风神", "bs", "fs"),
+    ("baden", "巴登", "wl", "yx"),
+    ("jumo", "锯魔", "em", "zs"),
+    ("fuermosi", "福尔摩斯", "xk", "fz"),
+    ("seen", "瑟恩", "yg", "zs"),
+    ("taipeixi", "苔佩希", "wl", "fz"),
+    ("jinwei", "禁卫", "wl", "zs"),
+]:
+    HERO_CN_NAMES[_key] = _name
+    HERO_RACE[_key] = _race
+    HERO_JOB[_key] = _job

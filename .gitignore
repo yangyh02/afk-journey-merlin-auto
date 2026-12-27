@@ -1,36 +1,26 @@
-# Build artifacts
-build/
-dist/
-*.spec.bak
-*.pyz
-
-# Python cache
 __pycache__/
-*.pyc
-
-# User data - not part of source
-game_bot_config.json
-warehouse_heroes.txt
-shared/
-
-# IDE / tools
-.claude/
+*.py[cod]
+.venv/
+.env
 .vscode/
-opencv/
-
-# Dev tools and test scripts
-锚定工具.py
-test-single-drag.py
-test-formation.py
-click_ab.py
-main0hao.py
-
-# Old backups
-*.txt
-!requirements.txt
-
-# AHK source (only need the compiled exe)
-*.ahk
-
-# Debug screenshots
-debug/
+.idea/
+*.log
+*.tmp
+*.bak
+*.exe
+*.zip
+*.apk
+*.jks
+*.keystore
+/build/
+/dist/
+/config/
+/dataset/
+/debug/
+/runtime/
+/.aja-update/
+/aja-installed.json
+/game_bot_config.json
+/warehouse_heroes.txt
+/tools/
+/android/
